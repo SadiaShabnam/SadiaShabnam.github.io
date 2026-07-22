@@ -619,7 +619,7 @@ p {
     width: 100%;
   }
 
-  .P3Art1 {
+  .P3Art1, .P4Art1 {
     grid-column: 1;
     grid-row: 1;
     cursor: pointer;
@@ -627,7 +627,7 @@ p {
     width:100%;
   }
 
-  .P3Art2 {
+  .P3Art2, .P4Art2 {
     grid-column: 2;
     grid-row: 1;
     cursor: pointer;
@@ -668,7 +668,7 @@ p {
       gap: 1rem;
     }
 
-    .P1Art1, .P3Art1, .PP1Art1 {
+    .P1Art1, .P3Art1, .PP1Art1, .P4Art1 {
       grid-column: 1;
       grid-row: 1;
       cursor: pointer;
@@ -682,7 +682,7 @@ p {
       width:90%;
     }
   
-    .P3Art2, .PP1Art2 {
+    .P3Art2, .PP1Art2, .P4Art2 {
       grid-column: 1;
       grid-row: 2;
       text-align: justify;
@@ -713,3 +713,27 @@ p {
       font-size: medium;
     }
   }
+
+  .flip-card:hover .bar.manual.P4first {
+    height: 92%;
+  }
+  
+  .flip-card:hover .bar.asset.P4first {
+    height: 12%;
+  }  
+
+  .flip-card:hover .bar.manual.P4second {
+    height: 92%;
+  }
+  
+  .flip-card:hover .bar.asset.P4second {
+    height: 60%;
+  }  
+
+  .flip-card:hover .bar.manual.P4third {
+    height: 78%;
+  }
+  
+  .flip-card:hover .bar.asset.P4third {
+    height: 7%;
+  }  
