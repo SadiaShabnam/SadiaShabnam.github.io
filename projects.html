@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome to Sadia's portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Projects | Sadia Shabnam</title>
+    <meta name="description" content="Professional and personal projects by Sadia Shabnam.">
+    <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body class="bodyClass" id="bd">
@@ -31,172 +31,6 @@
             </div>
             <div id="Professional projects" class="tabcontent">
                 <h3>During my tenure in professional settings, I've led and collaborated on the following projects.</h3>
-                <button class="collapsible">The Clean Room</button>
-                    <div class="content">
-                        <div class="innercontent">
-                            <fieldset class="fs">
-                                <legend class="lgndclass">Product Overview</legend>
-                                <div class="innerpara">
-                                    Clean Room is an agile enterprise middleware platform that automatically scans hospital EHR clinical payloads for data inconsistencies and insurer-specific compliance rules before file translation. By catching and correcting errors via an interactive billing workspace, it prevents expensive insurance denials and optimizes the hospital's revenue cycle workflow.
-                                </div>
-                                <u>Product Users</u>
-                                <div class="innerpara">
-                                    The primary users of this platform are:
-									<div style="text-indent: 5%;">&bull; &ensp;Billing clerk</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;Billing manager</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;Compliance officer</div>
-                                </div>
-                                <u>Problem Statement</u>
-                                <div class="innerpara">
-                                    Hospital networks lose millions annually when insurance claims are rejected due to administrative typos and constantly changing insurer billing rules. Along with the monetary loses there is time lost as well. Internal administrative backlog and slow manual corrections cause claims to miss strict payer filing deadlines (often 90 days from the service date), resulting in permanent, un-appealable financial write-offs.
-                                </div>
-                                <u>Product Objective</u>
-                                <div class="innerpara">
-                                    The Clean Room aims to:
-                                    <div style="text-indent: 5%;">1. &ensp;Minimize claim denial rates by catching administrative and coding errors before submission.</div>
-                                    <div style="text-indent: 5%;">2. &ensp;Eliminate manual billing labor by automating the error detection and data verification process.</div>
-                                    <div style="text-indent: 5%;">3. &ensp;Prevent timely filing write-offs by expediting the correction and resubmission of flawed claims.</div>
-                                    <div style="text-indent: 5%;">4. &ensp;Enforce strict HIPAA compliance through automated data encryption, masking, and immutable access logging.</div>
-                                    <div style="text-indent: 5%;">5. &ensp;Provide an intuitive correction workspace that enables billing teams to fix errors with minimal clicks.</div>
-                                </div>
-                            </fieldset><br/>
-                            <fieldset class="fs">
-                                <legend class="lgndclass">Strategy & Execution</legend>
-                                <div class="innerpara">To build this platform, we assembled a cross-functional team with deep expertise in healthcare domain, complaince adherence and enterprise software:
-                                    <div style="text-indent: 5%;">&bull; &ensp;Business Team: Defined the flow of process and claims filing along with finding the top frequently encountered errors.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;Product Team: Designed the validations based on cases, file generation and DB updation.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;Design Team: Creates a highly optimized, low-clutter user experience that allows billing operators to diagnose and fix errors with minimal clicks.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;Engineering Team: Built a highly performant, secure, and scalable cloud architecture that processes thousands of EHR data payloads seamlessly.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;Legal & Compliance Team: Ensured ethical and compliant data practices were set and followed by adhering to healthcare data privacy laws.</div>
-                                </div>
-                                <u>Prioritization</u>
-                                <div class="innerpara">
-                                    The MVP was focused on:
-                                    <div style="text-indent: 5%;">&bull; &ensp;A Python-based serverless pipeline that extracts raw clinical JSON data from the EHR and screens it against the frequently encountered errors.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;A secure React-based frontend web page that displays flagged errors alongside clinical data, allowing billing clerks to manually fix typos and re-trigger validation.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;A private AWS DB that logs claims with full AES-256 encryption, paired with a translator module that outputs scrubbed data into a valid EDI 837 transmission file format.</div>
-                                </div>
-                                <u>Methodology & Tools</u>
-                                <div class="innerpara">
-                                    We adopted Agile methodology to ensure iterative development and stakeholder feedback incorporation:
-                                    <div style="text-indent: 5%;">&bull; &ensp;Scrum framework enabled bi-weekly sprints, backlog grooming, and sprint reviews.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;Azure DevOps: Used for sprint planning, task tracking, and release management.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;Test-Driven Development: Python unit test validation parameters were written to ensure structural stability.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;DevSecOps Implementation: Embedding automated security scanning directly into the pipeline to catch compliance flaws early.</div>
-                                </div>
-                            </fieldset><br/>
-                            <fieldset class="fs">
-                                <legend class="lgndclass">Product Impact & Metrics</legend>
-                                <div class="card-container">
-                                    <div class="flip-card">
-                                        <div class="flip-card-inner">
-                                            <div class="flip-card-front">
-                                                <div class="circle">
-                                                    <span class="circle-content">83</span>%
-                                                </div>
-                                                <p class="description">Drastic Reduction in Claim Denials</p>
-                                            </div>
-                                            <div class="flip-card-back">
-                                                <div class="graph-wrapper">
-                                                    <div class="y-axis-label">Rejected Claims (monthly avg)</div>
-                                                    <div class="y-axis-units">
-                                                        <div>800</div>
-                                                        <div>700</div>
-                                                        <div>600</div>
-                                                        <div>500</div>
-                                                        <div>400</div>
-                                                        <div>300</div>
-                                                        <div>200</div>
-                                                        <div>100</div>
-                                                    </div>
-                                                    <div class="bar-graph">
-                                                        <div class="bar manual P4first"><span>Manual</span></div>
-                                                        <div class="bar asset P4first"><span>Asset</span></div>
-                                                    </div>
-                                                    <div class="x-axis-line"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="flip-card">
-                                        <div class="flip-card-inner">
-                                            <div class="flip-card-front">
-                                                <div class="circle">
-                                                    <span class="circle-content">30</span>%
-                                                </div>
-                                                <p class="description">Accelerated Cash Flow and Revenue Capture</p>
-                                            </div>
-                                            <div class="flip-card-back">
-                                                <div class="graph-wrapper">
-                                                    <div class="y-axis-label">Time saved (in hours)</div>
-                                                    <div class="y-axis-units">
-                                                        <div>84</div>
-                                                        <div>72</div>
-                                                        <div>60</div>
-                                                        <div>48</div>
-                                                        <div>36</div>
-                                                        <div>24</div>
-                                                        <div>12</div>
-                                                    </div>
-                                                    <div class="bar-graph">
-                                                        <div class="bar manual P4second"><span>Manual</span></div>
-                                                        <div class="bar asset P4second"><span>Asset</span></div>
-                                                    </div>
-                                                    <div class="x-axis-line"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="flip-card">
-                                        <div class="flip-card-inner">
-                                            <div class="flip-card-front">
-                                                <div class="circle">
-                                                    <span class="circle-content">92</span>%
-                                                </div>
-                                                <p class="description">Decreased Operational Overhead</p>
-                                            </div>
-                                            <div class="flip-card-back">
-                                                <div class="graph-wrapper">
-                                                    <div class="y-axis-label">Time (in hours)</div>
-                                                    <div class="y-axis-units">
-                                                        <div>7</div>
-                                                        <div>6</div>
-                                                        <div>5</div>
-                                                        <div>4</div>
-                                                        <div>3</div>
-                                                        <div>2</div>
-                                                        <div>1</div>
-                                                    </div>
-                                                    <div class="bar-graph">
-                                                        <div class="bar manual P4third"><span>Manual</span></div>
-                                                        <div class="bar asset P4third"><span>Asset</span></div>
-                                                    </div>
-                                                    <div class="x-axis-line"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </fieldset><br/>
-                            <fieldset class="fs">
-                                <legend class="lgndclass">Reflections</legend>
-                                <div class="innerpara">Building this platform highlighted the importance of domain-specific issues:
-                                    <div style="text-indent: 5%;">&bull; &ensp;Insurance Rules Are Too Fluid for Static Code: Hardcoded validation logic breaks down quickly because payers shift rules constantly.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;Upstream Data Garbage Demands Upstream Training: True long-term operational success requires feeding error patterns back into front-desk training programs to avoid errors.</div>
-                                    <div style="text-indent: 5%;">&bull; &ensp;Synthetic Data Testing Has Clear Structural Limitations: While synthetic data generators (like Faker) are necessary for early-stage compliance, they cannot accurately mimic the unpredictable anomalies found in real-world EHR records.</div>
-                                </div>
-                            </fieldset><br/>
-                            <fieldset class="fs">
-                                <legend class="lgndclass">Artefacts</legend>
-                                <div class="innerpara">Due to confidentiality and data sensitivity, mockups have been provided in place of production artefacts.
-                                </div>
-                                <div class="artefacts-container">
-                                    <img class="P4Art1 enlargeable" src="TheCleanRoom1.jpg">
-                                    <img class="P4Art2 enlargeable" src="TheCleanRoom2.png">
-                                </div>
-                            </fieldset>
-                        </div>
-                    </div>
                 <button class="collapsible">Supply Disruption Identifier</button>
                     <div class="content">
                         <div class="innercontent">
@@ -359,8 +193,8 @@
                                 <div class="innerpara">Due to confidentiality and data sensitivity, mockups have been provided in place of production artefacts.
                                 </div>
                                 <div class="artefacts-container">
-                                    <img class="P3Art1 enlargeable" src="SDI1.png">
-                                    <img class="P3Art2 enlargeable" src="SDI2.png">
+                                    <img class="P3Art1 enlargeable" src="assets/images/SDI1.webp" alt="Supply Disruption Identifier mockup">
+                                    <img class="P3Art2 enlargeable" src="assets/images/SDI2.webp" alt="Supply Disruption Identifier mockup">
                                 </div>
                             </fieldset>
                         </div>
@@ -371,7 +205,7 @@
                             <fieldset class="fs">
                                 <legend class="lgndclass">Product Overview</legend>
                                 <div class="innerpara">
-                                    Its every organizations responsibility to ensure customer data is protected and managed effectively.
+                                    It's every organization's responsibility to ensure customer data is protected and managed effectively.
                                     To ensure and assess this, the AICPA (American Institute of Certified Public Accountants) developed certain frameworks.
                                     Most of these frameworks are designed to audit and provide compliant reports to organizations aiming to build trust with their customers, gain a competitive edge or enhance internal policies.
                                 </div>
@@ -521,7 +355,7 @@
                                 <div class="innerpara">To comply with my employer's confidentiality and privacy policies, the mockups have been provided instead of the exact artefacts.
                                 </div>
                                 <div class="artefacts-container">
-                                    <img class="P1Art1 enlargeable" src="SOCAccelerator.png">
+                                    <img class="P1Art1 enlargeable" src="assets/images/SOCAccelerator.webp" alt="SOC Accelerator mockup">
                                     <div class="P1Art2">
                                         The following are macro enabled excel prototypes that mimic the addition and deletion operations of an engagement's controls.
                                         <br/><br/>
@@ -540,7 +374,7 @@
                                       Unfortunately, on successful download of this file, you may not be able to view it in its full glory since macros are commonly used to distribute malware.<br/><br/>
                                       You can follow the steps mentioned <a href='https://support.microsoft.com/en-us/topic/a-potentially-dangerous-macro-has-been-blocked-0952faa0-37e7-4316-b61d-5b5ed6024216'>here</a> or better yet, connect with me so that I can walk you through my work.<br/><br/>
                                       If you are a risk taker and have unblocked the macro enabled file by following the steps in the above shared link, you will still have to click on the 'Enable Content' button upon opening the file, for the macro functions to work seamlessly.<br/>
-                                      <img class="enlargeable" src="WarningImageMacros.png" style="cursor: pointer; width: 100%">
+                                      <img class="enlargeable" src="assets/images/WarningImageMacros.webp" alt="Excel macro security warning" style="cursor: pointer; width: 100%">
                                     </div>
                                 </div>
                             </fieldset>
@@ -553,7 +387,7 @@
                                 <legend class="lgndclass">Product Overview</legend>
                                 <div class="innerpara">
                                     Any asset's lifespan depends on its quality. To ensure consistent quality product is delivered to the end users, most products undergo rigorous testing.
-                                    One of the type of testing is to ensure that the product doesn't deviate from its original purpose and quality standard; A repetitive set of test scripts - Regression suites.
+                                    One of the types of testing is to ensure that the product doesn't deviate from its original purpose and quality standard; A repetitive set of test scripts - Regression suites.
                                     To accomplish this, the Script Automator was developed. It is a low-code automation tool designed to streamline the creation and maintenance of test scripts for web applications.
                                     It empowers users to generate test cases by either manually scraping DOM elements or using an intuitive click-and-record interface. Once elements are captured, users can edit and customize the test logic, enabling dynamic and reusable test flows.
                                     The asset reduces dependency on traditional scripting, accelerates QA cycles, and enhances test coverage with minimal manual effort.
@@ -709,8 +543,8 @@
                                 <div class="innerpara">To comply with my employer's confidentiality and privacy policies, the mockups have been provided instead of the exact artefacts.
                                 </div>
                                 <div class="artefacts-container">
-                                    <img class="P3Art1 enlargeable" src="ScriptAutomator1.png">
-                                    <img class="P3Art2 enlargeable" src="ScriptAutomator2.png">
+                                    <img class="P3Art1 enlargeable" src="assets/images/ScriptAutomator1.webp" alt="Script Automator mockup">
+                                    <img class="P3Art2 enlargeable" src="assets/images/ScriptAutomator2.webp" alt="Script Automator mockup">
                                 </div>
                             </fieldset>
                         </div>
@@ -811,8 +645,8 @@
                                     The mural I painted is documented in the PDF below. It captures not just color and form, but the emotional landscape of someone fighting to stay afloat. It's imperfect, raw, and deeply personal—and that's exactly why it matters.
                                 </div>
                                 <div class="artefacts-container">
-                                    <img class="PP1Art1 enlargeable" src="ThruTheDoor.png">
-                                    <img class="PP1Art2 enlargeable" src="UpClose.jpg">
+                                    <img class="PP1Art1 enlargeable" src="assets/images/ThruTheDoor.webp" alt="Wall mural">
+                                    <img class="PP1Art2 enlargeable" src="assets/images/UpClose.webp" alt="Close-up of the wall mural">
                                 </div>
                             </fieldset>
                         </div>
@@ -829,6 +663,6 @@
   
     <!-- <div style="height: 300pt"></div> -->
     <script src="scripts/projects.js"></script>
-    <script src="scripts/footerLoad.js"></script>
+    <script src="scripts/footer.js"></script>
 </body>
 </html>
